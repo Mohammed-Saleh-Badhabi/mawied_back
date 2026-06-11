@@ -1,0 +1,102 @@
+﻿
+  GET|HEAD        / ........................................................ login.view ظ║ AuthController@showLoginForm
+  POST            api/admin/accounts/{userId}/approve ............................. Api\AdminController@approveAccount
+  DELETE          api/admin/accounts/{userId}/reject ............................... Api\AdminController@rejectAccount
+  GET|HEAD        api/admin/appointments ...................................... Api\AdminController@getAllAppointments
+  POST            api/admin/appointments .......................................... Api\AdminController@addAppointment
+  PUT             api/admin/appointments/{appointmentId} ....................... Api\AdminController@updateAppointment
+  DELETE          api/admin/appointments/{appointmentId} ....................... Api\AdminController@deleteAppointment
+  GET|HEAD        api/admin/pending-accounts .................................. Api\AdminController@getPendingAccounts
+  POST            api/forgot-password/reset ................................ Api\PasswordResetController@resetPassword
+  POST            api/forgot-password/send-otp ................................... Api\PasswordResetController@sendOtp
+  POST            api/forgot-password/verify-otp ............................... Api\PasswordResetController@verifyOtp
+  POST            api/login ................................................................. Api\AuthController@login
+  POST            api/logout ............................................................... Api\AuthController@logout
+  GET|HEAD        api/nurse/history ............................................ Api\NurseController@getRecentPatients
+  POST            api/nurse/preparations ........................................ Api\NurseController@storePreparation
+  GET|HEAD        api/nurse/profile ................................................... Api\NurseController@getProfile
+  PUT             api/nurse/profile ................................................ Api\NurseController@updateProfile
+  POST            api/nurse/profile/avatar .......................................... Api\NurseController@uploadAvatar
+  DELETE          api/nurse/profile/avatar .......................................... Api\NurseController@deleteAvatar
+  GET|HEAD        api/nurse/sessions ............................................ Api\NurseController@getTodaySessions
+  GET|HEAD        api/nurse/sessions/filter .................................... Api\NurseController@getSessionsByDate
+  GET|HEAD        api/nurse/upcoming ............................................ Api\NurseController@getUpcomingShift
+  GET|HEAD        api/patient/appointments ..................................... Api\PatientController@getAppointments
+  GET|HEAD        api/patient/communications .......................................... Api\ComunationController@index
+  GET|HEAD        api/patient/history ........................................ Api\PatientController@getMedicalHistory
+  GET|HEAD        api/patient/profile ............................................... Api\PatientController@getProfile
+  PUT             api/patient/profile ............................................ Api\PatientController@updateProfile
+  POST            api/patient/profile/avatar ...................................... Api\PatientController@uploadAvatar
+  DELETE          api/patient/profile/avatar ...................................... Api\PatientController@deleteAvatar
+  GET|HEAD        api/patient/upcoming .................................. Api\PatientController@getUpcomingAppointment
+  POST            api/register ........................................................... Api\AuthController@register
+  GET|HEAD        api/user ......................................................................... routes/api.php:25
+  GET|HEAD        appointments ................................ appointments.index ظ║ Admin\AppointmentController@index
+  GET|HEAD        appointments/create ....................... appointments.create ظ║ Admin\AppointmentController@create
+  GET|HEAD        appointments/export/pdf ................... appointments.pdf ظ║ Admin\AppointmentController@exportPDF
+  GET|HEAD        appointments/rooms/{room}/pdf ... appointments.rooms.pdf ظ║ Admin\AppointmentController@exportRoomPDF
+  GET|HEAD        appointments/rooms/{room}/show .. appointments.rooms.showRoom ظ║ Admin\AppointmentController@showRoom
+  POST            appointments/store-group .......... appointments.storeGroup ظ║ Admin\AppointmentController@storeGroup
+  PUT             appointments/{appointment} ................ appointments.update ظ║ Admin\AppointmentController@update
+  DELETE          appointments/{appointment} .............. appointments.destroy ظ║ Admin\AppointmentController@destroy
+  GET|HEAD        appointments/{appointment}/edit ............... appointments.edit ظ║ Admin\AppointmentController@edit
+  GET|HEAD        comunations ................................... comunations.index ظ║ Admin\ComunationController@index
+  POST            comunations ................................... comunations.store ظ║ Admin\ComunationController@store
+  GET|HEAD        comunations/create .......................... comunations.create ظ║ Admin\ComunationController@create
+  GET|HEAD        comunations/{comunation} ........................ comunations.show ظ║ Admin\ComunationController@show
+  PUT|PATCH       comunations/{comunation} .................... comunations.update ظ║ Admin\ComunationController@update
+  DELETE          comunations/{comunation} .................. comunations.destroy ظ║ Admin\ComunationController@destroy
+  GET|HEAD        comunations/{comunation}/edit ................... comunations.edit ظ║ Admin\ComunationController@edit
+  GET|HEAD        dashboard .............................................. dashboard ظ║ Admin\DashboardController@index
+  POST            login ................................................................. login ظ║ AuthController@login
+  POST            logout .............................................................. logout ظ║ AuthController@logout
+  GET|HEAD        nurses .................................................. nurses.index ظ║ Admin\NurseController@index
+  POST            nurses .................................................. nurses.store ظ║ Admin\NurseController@store
+  GET|HEAD        nurses/create ......................................... nurses.create ظ║ Admin\NurseController@create
+  GET|HEAD        nurses/export/pdf ..................................... nurses.pdf ظ║ Admin\NurseController@exportPDF
+  GET|HEAD        nurses/{nurse} ............................................ nurses.show ظ║ Admin\NurseController@show
+  PUT|PATCH       nurses/{nurse} ........................................ nurses.update ظ║ Admin\NurseController@update
+  DELETE          nurses/{nurse} ...................................... nurses.destroy ظ║ Admin\NurseController@destroy
+  GET|HEAD        nurses/{nurse}/edit ....................................... nurses.edit ظ║ Admin\NurseController@edit
+  GET|HEAD        patient-records ........................ patient_records.index ظ║ Admin\SessionRecordController@index
+  GET|HEAD        patient-records/patient/{id} patient_records.showPatient ظ║ Admin\SessionRecordController@showPatient
+  GET|HEAD        patient-records/patient/{id}/pdf patient_records.exportPatientPdf ظ║ Admin\SessionRecordController@eظخ
+  GET|HEAD        patient-records/session/{roomId}/{date} patient_records.showSession ظ║ Admin\SessionRecordControllerظخ
+  GET|HEAD        patient-records/session/{roomId}/{date}/pdf patient_records.exportSessionPdf ظ║ Admin\SessionRecordCظخ
+  GET|HEAD        patients ............................................ patients.index ظ║ Admin\PatientController@index
+  POST            patients ............................................ patients.store ظ║ Admin\PatientController@store
+  GET|HEAD        patients/create ................................... patients.create ظ║ Admin\PatientController@create
+  GET|HEAD        patients/export/pdf ............................. patients.pdf ظ║ Admin\PatientController@generatePDF
+  GET|HEAD        patients/{patient} .................................... patients.show ظ║ Admin\PatientController@show
+  PUT|PATCH       patients/{patient} ................................ patients.update ظ║ Admin\PatientController@update
+  DELETE          patients/{patient} .............................. patients.destroy ظ║ Admin\PatientController@destroy
+  GET|HEAD        patients/{patient}/edit ............................... patients.edit ظ║ Admin\PatientController@edit
+  GET|HEAD        requests ............................................ requests.index ظ║ Admin\RequestController@index
+  GET|HEAD        requests/{id} ......................................... requests.show ظ║ Admin\RequestController@show
+  POST            requests/{id}/accept .............................. requests.accept ظ║ Admin\RequestController@accept
+  POST            requests/{id}/reject .............................. requests.reject ظ║ Admin\RequestController@reject
+  DELETE          requests/{id}/reject .................................... requests. ظ║ Admin\RequestController@reject
+  GET|HEAD        rooms ..................................................... rooms.index ظ║ Admin\RoomController@index
+  POST            rooms ..................................................... rooms.store ظ║ Admin\RoomController@store
+  GET|HEAD        rooms/create ............................................ rooms.create ظ║ Admin\RoomController@create
+  GET|HEAD        rooms/export/pdf ........................................ rooms.pdf ظ║ Admin\RoomController@exportPDF
+  GET|HEAD        rooms/{room} ................................................ rooms.show ظ║ Admin\RoomController@show
+  PUT|PATCH       rooms/{room} ............................................ rooms.update ظ║ Admin\RoomController@update
+  DELETE          rooms/{room} .......................................... rooms.destroy ظ║ Admin\RoomController@destroy
+  GET|HEAD        rooms/{room}/edit ........................................... rooms.edit ظ║ Admin\RoomController@edit
+  GET|HEAD        sanctum/csrf-cookie .............. sanctum.csrf-cookie ظ║ Laravel\Sanctum ظ║ CsrfCookieController@show
+  POST            save-fcm-token ............................... save.fcm.token ظ║ Admin\ProfileController@saveFCMToken
+  GET|HEAD        search ................................................ global.search ظ║ GlobalSearchController@index
+  GET|HEAD        settings ............................................ settings.index ظ║ Admin\SettingController@index
+  GET|HEAD        settings/backups/backups .............................. backups.index ظ║ Admin\BackupController@index
+  POST            settings/backups/backups/create ..................... backups.create ظ║ Admin\BackupController@create
+  DELETE          settings/backups/backups/delete/{file} .............. backups.delete ظ║ Admin\BackupController@delete
+  GET|HEAD        settings/backups/backups/download/{file} ........ backups.download ظ║ Admin\BackupController@download
+  GET|HEAD        settings/edit_profile ................. settings.edit_profile ظ║ Admin\SettingController@edit_profile
+  PUT             settings/update-profile ................... settings.update_profile ظ║ Admin\SettingController@update
+  GET|HEAD        storage/{path} storage.local ظ║ vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemServiceظخ
+  PUT             storage/{path} storage.local.upload ظ║ vendor/laravel/framework/src/Illuminate/Filesystem/Filesystemظخ
+  GET|HEAD        up ..... vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:219
+
+                                                                                                   Showing [98] routes
+
